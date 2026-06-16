@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="Prajwal Shrestha | CA Aspirant & Content Creator">
+    <meta name="description" content="Portfolio of Prajwal Shrestha, specializing in NEPSE financial analysis, transaction processing systems, and Pikha Lakhu cultural heritage documentation.">
+    <meta name="keywords" content="About Prajwal Shrestha, About CA, ICAN, share tax calculator, share , Share Calculator, Share calculator, NEPSE, Tax Tool, Web Developer, prajwal shrestha">
+    <meta name="author" content="Prajwal Shrestha">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://prajwalshrestha2.com.np/">
+    <meta property="og:title" content="Prajwal Shrestha | Financial Analyst & Creator">
+    <meta property="og:description" content="Explore my work in financial management and cultural architectural documentation.">
+    <meta property="og:image" content="https://prajwalshrestha2.com.np/picture.jpg">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://yourdomain.com/">
+    <meta property="twitter:title" content="Prajwal Shrestha | Financial Analyst & Creator">
+    <meta property="twitter:description" content="Explore my work in financial management and cultural architectural documentation.">
+    <meta property="twitter:image" content="https://yourdomain.com/your-archive-image.jpg">
+
+    <link rel="icon" href="fav.png">
+    <title>Tax Tool | Prajwal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Prajwal Shrestha",
+  "url": "https://prajwalshrestha2.com.np",
+  "jobTitle": "Market Analyst, CA Student and Front-end Developer",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Kathmandu",
+    "addressCountry": "Nepal"
+  },
+  "alumniOf": {
+    "@type": "Chartered Accountancy",
+    "name": "Institute of Chartered Accountants of Nepal"
+  },
+  "knowsAbout": [
+    "Chartered Accountancy",
+    "CA Aspirant",
+    "Front-end Web Development",
+    "Financial Systems",
+    "Stock Market Analysis",
+    "Prajwal Shrestha"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/prajwalshresthaaa",
+    "https://github.com/Prajwalshresthaofficial",
+    "https://www.youtube.com/@Prajwalshresthaa"
+  ],
+  "description": "Prajwal Shrestha is a Market Analyst, Front-end Web Developer, and CA aspirant specializing in financial technology and digital content creation."
+}
+</script>
+
+    <style>
+        /* Fix: equal spacing for breakdown rows */
+        .breakdown-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 6px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.07);
+        }
+        .breakdown-row:last-child {
+            border-bottom: none;
+        }
+        .breakdown-row .label {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.78rem;
+            flex: 1;
+        }
+        .breakdown-row .value {
+            color: rgba(255,255,255,0.9);
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-align: right;
+            min-width: 110px;
+        }
+        .breakdown-row.total .label,
+        .breakdown-row.total .value {
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.85rem;
+        }
+        .breakdown-row.highlight .value {
+            color: #fbbf24;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body x-data="taxCalculator()" class="bg-[#0f172a] text-slate-200">
+
+    <nav class="fixed top-0 w-full z-50 glass-card !rounded-none border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <span class="text-xl font-bold text-blue-400">PR.</span>
+            </div>
+            <div class="flex gap-8">
+                <a href="./home" class="nav-link">Home</a>
+                <a href="./about" class="nav-link">About</a>
+                <a href="./tax" class="nav-link active">Tax Tool</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-32 max-w-6xl mx-auto px-6">
+        <div class="grid lg:grid-cols-3 gap-8 items-start">
+            
+            <!-- Left: Calculator Form -->
+            <div class="lg:col-span-2 glass-card p-10 space-y-8 fade-up">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                    <h2 class="text-2xl font-bold text-white">Share Calculator</h2>
+                    
+                    <div class="flex items-center gap-3">
+                        <button @click="clearFields()" 
+                                class="px-4 py-2 border border-slate-700 rounded-xl text-[10px] font-bold text-slate-400 hover:bg-slate-800 hover:text-white transition-all uppercase tracking-widest">
+                            Clear
+                        </button>
+
+                        <div class="flex bg-[#1e293b] p-1 rounded-xl border border-slate-700">
+                            <button @click="mode = 'buy'" 
+                                    :class="mode === 'buy' ? 'bg-blue-600 text-white shadow-lg' : 'text-slate-500'" 
+                                    class="px-6 py-2 rounded-lg text-xs font-bold transition-all duration-300">BUY</button>
+                            <button @click="mode = 'sell'" 
+                                    :class="mode === 'sell' ? 'bg-blue-600 text-white shadow-lg' : 'text-slate-500'" 
+                                    class="px-6 py-2 rounded-lg text-xs font-bold transition-all duration-300">SELL</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+
+                    <div>
+                        <label class="label-text">Quantity</label>
+                        <input type="number" x-model.number="qty" placeholder="0" class="input-field">
+
+                        <div class="mt-6">
+                            <label class="label-text">Share Type</label>
+                            <select x-model="shareType" class="input-field">
+                                <option value="IPO">IPO</option>
+                                <option value="FPO">FPO</option>
+                                <option value="Secondary">Secondary</option>
+                                <option value="Right">Right</option>
+                                <option value="Bonus">Bonus</option>
+                                <option value="Auction">Auction</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                     <div x-show="mode === 'sell'" x-transition class="mt-6">
+                        <label class="label-text">Investor Type</label>
+                        <select x-model="holding" class="input-field">
+                            <option value="long">Individual: More than 1 Year (7.5%)</option>
+                            <option value="short">Individual: Less than 1 Year (10%)</option>
+                            <option value="institutional">Institutional (10%)</option>
+                        </select>
+
+                        <div x-show="mode === 'sell'" x-transition class="mt-6">
+                            <label class="label-text">Sell Price Per Unit (Rs)</label>
+                            <input type="number" x-model.number="sellPrice" placeholder="0.00" class="input-field">
+                        </div>
+                    </div>
+
+                    <div class="md:col-span-2 lg:col-span-1">
+                        <label class="label-text">Purchase Price Per Unit (Rs)</label>
+                        <input type="number" x-model.number="buyPrice" placeholder="0.00" class="input-field">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Detailed Breakdown -->
+            <div class="bg-gradient-to-br from-blue-600 to-indigo-900 p-8 rounded-[2rem] shadow-2xl space-y-4 fade-up">
+                <h3 class="font-bold border-b border-white/20 pb-4 text-white text-sm tracking-wide">Detailed Breakdown</h3>
+
+                <!-- BUY MODE -->
+                <template x-if="mode === 'buy'">
+                    <div>
+                        <div class="text-white/40 uppercase tracking-widest font-bold text-[10px] mb-3">Buy Side</div>
+                        <div>
+                            <div class="breakdown-row">
+                                <span class="label">Share Type</span>
+                                <span class="value" x-text="shareType"></span>
+                            </div>
+                            <div class="breakdown-row">
+                                <span class="label">Commission</span>
+                                <span class="value" x-text="'Rs ' + results.buyComm"></span>
+                            </div>
+                            <div class="breakdown-row">
+                                <span class="label">SEBON Fee</span>
+                                <span class="value" x-text="'Rs ' + results.buySebon"></span>
+                            </div>
+                            <div class="breakdown-row">
+                                <span class="label">DP Charge</span>
+                                <span class="value" x-text="'Rs ' + results.dp"></span>
+                            </div>
+                            <div class="breakdown-row total" style="margin-top:8px; padding-top:10px; border-top:1px solid rgba(255,255,255,0.2); border-bottom:none;">
+                                <span class="label">Total Investment</span>
+                                <span class="value" x-text="'Rs ' + results.wacc"></span>
+                            </div>
+                        </div>
+                    </div>
+                </template>
+
+                <!-- SELL MODE -->
+                <template x-if="mode === 'sell'">
+                    <div>
+                        <div class="text-white/40 uppercase tracking-widest font-bold text-[10px] mb-3">Sell Side</div>
+                        <div>
+                            <div class="breakdown-row">
+                                <span class="label">Share Type</span>
+                                <span class="value" x-text="shareType"></span>
+                            </div>
+                            <div class="breakdown-row">
+                                <span class="label">Commission</span>
+                                <span class="value" x-text="'Rs ' + results.sellComm"></span>
+                            </div>
+                            <div class="breakdown-row">
+                                <span class="label">SEBON Fee</span>
+                                <span class="value" x-text="'Rs ' + results.sellSebon"></span>
+                            </div>
+                            <div class="breakdown-row">
+                                <span class="label">DP Charge</span>
+                                <span class="value" x-text="'Rs ' + results.dp"></span>
+                            </div>
+                            <div class="breakdown-row highlight">
+                                <span class="label">Capital Gain Tax</span>
+                                <span class="value" style="color:#fbbf24;" x-text="'Rs ' + results.cgt"></span>
+                            </div>
+
+                            <div style="margin-top:16px; padding-top:14px; border-top:1px solid rgba(255,255,255,0.2);">
+                                <div class="text-[10px] uppercase tracking-widest text-white/60 mb-1">Total Amount Receivable (Rs)</div>
+                                <div class="text-3xl font-bold text-white tracking-tighter" x-text="'Rs ' + results.receivable"></div>
+                            </div>
+                            <div style="margin-top:12px;">
+                                <div class="text-[10px] uppercase tracking-widest text-white/60 mb-1">Profit / Loss (Rs)</div>
+                                <div :class="results.isProfit ? 'text-emerald-300' : 'text-red-400'" 
+                                     class="text-2xl font-bold" 
+                                     x-text="'Rs ' + results.profit"></div>
+                            </div>
+                        </div>
+                    </div>
+                </template>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-slate-800/50 text-center">
+        <p class="footer-text">© Prajwal Shrestha 2026. <a href="./terms" class="footer-link">T&amp;C Applied</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

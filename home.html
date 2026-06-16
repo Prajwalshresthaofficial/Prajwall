@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="Prajwal Shrestha | CA Aspirant & Content Creator">
+    <meta name="description" content="A personal platform by Prajwal Shrestha featuring tools, insights, and resources on finance, technology, and creativity—helping users simplify decisions and explore new ideas.">
+    <meta name="keywords" content="About Prajwal Shrestha, About CA, ICAN, share tax calculator, NEPSE, Tax Tool, Pikha Lakhu, Web Developer, prajwal shrestha, Prajwal Newar ">
+    <meta name="author" content="Prajwal Shrestha">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://prajwalshrestha2.com.np/">
+    <meta property="og:title" content="Prajwal Shrestha | Financial Analyst & Creator">
+    <meta property="og:description" content="Explore my work in financial management and cultural architectural documentation.">
+    <meta property="og:image" content="https://prajwalshrestha2.com.np/picture.jpg">
+
+    <link rel="icon" href="fav.png">
+    <title>Prajwal | Portfolio</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Prajwal Shrestha",
+  "url": "https://prajwalshrestha2.com.np",
+  "jobTitle": "Market Analyst, CA Student and Front-end Developer",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Kathmandu",
+    "addressCountry": "Nepal"
+  },
+  "alumniOf": {
+    "@type": "Chartered Accountancy",
+    "name": "Institute of Chartered Accountants of Nepal"
+  },
+  "knowsAbout": [
+    "Chartered Accountancy",
+    "CA Aspirant",
+    "Front-end Web Development",
+    "Financial Systems",
+    "React",
+    "Stock Market Analysis",
+    "Prajwal Shrestha"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/prajwalshresthaaa",
+    "https://github.com/Prajwalshresthaofficial",
+    "https://www.youtube.com/@Prajwalshresthaa"
+  ],
+  "description": "Prajwal Shrestha is a Market Analyst, Front-end Web Developer, and CA aspirant specializing in financial technology and digital content creation."
+}
+</script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #f1f5f9;
+            animation: pageEnter 0.5s ease-out;
+        }
+
+        @keyframes pageEnter {
+            from { opacity: 0; transform: translateY(10px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ---- NAVBAR ---- */
+        .navbar {
+            background: rgba(15, 23, 42, 0.9);
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            padding: 0;
+        }
+        .navbar-brand {
+            font-weight: 800;
+            font-size: 1.2rem;
+            color: #60a5fa !important;
+            letter-spacing: -0.5px;
+        }
+        .nav-link {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #94a3b8 !important;
+            padding: 0.4rem 0.8rem !important;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            transition: color 0.2s;
+        }
+        .nav-link:hover {
+            color: #ffffff !important;
+        }
+        .nav-link.active {
+            color: #ffffff !important;
+            font-weight: 800;
+        }
+
+        /* ---- HERO ---- */
+        .hero-section {
+            padding: 100px 0 60px;
+            min-height: 92vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        .hero-img-wrap {
+            width: 100%;
+            max-width: 360px;
+        }
+        .hero-img-wrap img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            border-radius: 40% 60% 55% 45% / 45% 45% 55% 55%;
+            background: linear-gradient(135deg, #5c6bc0, #e040fb);
+            box-shadow: 0 20px 60px rgba(92,107,192,0.3);
+        }
+        .hero-highlight {
+            color: #3b82f6;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+        .badge-pill {
+            display: inline-flex;
+            gap: 6px;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 992px) {
+            .hero-section {
+                align-items: flex-start;
+                min-height: auto;
+                padding: 80px 0 40px;
+            }
+            .hero-img-wrap {
+                max-width: 100%;
+                margin: 0 auto;
+            }
+        }
+        .badge-pill span {
+            background: rgba(56, 189, 248, 0.12);
+            color: #7dd3fc;
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 6px 14px;
+            border-radius: 999px;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+        }
+        .hero-title {
+            font-size: clamp(3rem, 6vw, 4.5rem);
+            font-weight: 900;
+            line-height: 0.95;
+            color: #f8fafc;
+            margin-bottom: 16px;
+            letter-spacing: -0.02em;
+            max-width: 12ch;
+        }
+        .hero-title span {
+            display: block;
+            margin: 0;
+            padding: 0;
+        }
+        .hero-title .hero-highlight {
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            line-height: 0.9;
+        }
+        .hero-title .hero-creator {
+            color: #7dd3fc;
+            font-size: 0.95em;
+            font-weight: 800;
+            line-height: 0.95;
+            margin-top: 0.05em;
+        }
+        .hero-desc {
+            font-size: 1.05rem;
+            color: #dbeafe;
+            max-width: 520px;
+            line-height: 1.75;
+            margin: 0 0 32px;
+            text-align: left;
+        }
+        .btn-hero-primary {
+            background: #5c6bc0;
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: background 0.2s, transform 0.2s;
+            display: inline-block;
+        }
+        .btn-hero-primary:hover {
+            background: #3f51b5;
+            color: #fff;
+            transform: translateY(-2px);
+        }
+        .btn-hero-outline {
+            background: transparent;
+            color: #5c6bc0;
+            border: 2px solid #5c6bc0;
+            padding: 11px 28px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: all 0.2s;
+            display: inline-block;
+        }
+        .btn-hero-outline:hover {
+            background: #5c6bc0;
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        /* ---- HERO IMAGE ---- */
+        .hero-img-wrap {
+            position: relative;
+            display: inline-block;
+        }
+        .hero-img-wrap img {
+            width: 320px;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 40% 60% 55% 45% / 45% 45% 55% 55%;
+            background: linear-gradient(135deg, #5c6bc0, #e040fb);
+            box-shadow: 0 20px 60px rgba(92,107,192,0.3);
+        }
+        .dots-decoration {
+            position: absolute;
+            right: -24px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 5px;
+            opacity: 0.5;
+        }
+        .dots-decoration span {
+            width: 5px;
+            height: 5px;
+            background: #5c6bc0;
+            border-radius: 50%;
+            display: block;
+        }
+
+        /* ---- GALLERY ---- */
+        .gallery-section {
+            padding: 80px 0 100px;
+            background: #0f172a;
+            color: #cbd5e1;
+        }
+        .section-label {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: #7dd3fc;
+            margin-bottom: 32px;
+            display: inline-flex;
+            align-items: center;
+            gap: 14px;
+            position: relative;
+        }
+        .section-label::before {
+            content: '';
+            display: block;
+            width: 42px;
+            height: 2px;
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+        }
+        .gallery-img {
+            width: 100%;
+            aspect-ratio: 1;
+            object-fit: cover;
+            border-radius: 24px;
+            transition: transform 0.5s ease, opacity 0.5s ease;
+            display: block;
+        }
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 28px;
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.80), rgba(15, 23, 42, 0.72));
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+            border: 1px solid rgba(96, 165, 250, 0.14);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        .gallery-item::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(15,23,42,0) 40%, rgba(15,23,42,0.84) 100%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 35px 80px rgba(0, 0, 0, 0.45);
+        }
+        .gallery-item:hover::after {
+            opacity: 1;
+        }
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.08);
+        }
+        .gallery-item::before {
+            content: 'Featured';
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            z-index: 2;
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: #38bdf8;
+            background: rgba(15, 23, 42, 0.75);
+            padding: 6px 12px;
+            border-radius: 999px;
+            opacity: 0.95;
+        }
+        .gallery-item .gallery-caption {
+            position: absolute;
+            left: 18px;
+            bottom: 18px;
+            z-index: 2;
+            color: #f8fafc;
+            font-size: 0.95rem;
+            font-weight: 700;
+            line-height: 1.2;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        .gallery-item:hover .gallery-caption {
+            opacity: 1;
+        }
+
+        /* ---- SOCIAL LINKS ---- */
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #6c757d;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .social-link:hover { color: #5c6bc0; }
+        .social-link.yt:hover { color: #dc3545; }
+
+        /* ---- FOOTER ---- */
+        footer {
+            background: #0f172a;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            padding: 28px 0;
+        }
+        footer p {
+            color: #cbd5e1;
+            font-size: 0.92rem;
+            margin: 0;
+        }
+        footer a {
+            color: #7dd3fc;
+            text-decoration: none;
+        }
+        footer a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-md fixed-top shadow-sm">
+        <div class="container" style="max-width:1100px;">
+            <a class="navbar-brand" href="./home">PR.</a>
+            <div class="d-flex gap-1">
+                <a href="./home" class="nav-link active">Home</a>
+                <a href="./about" class="nav-link">About</a>
+                <a href="./tax" class="nav-link">Tax Tool</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-section">
+        <div class="container" style="max-width:1100px;">
+            <div class="row align-items-center g-5">
+
+                <!-- Left: Text -->
+                <div class="col-md-6">
+                    <div class="badge-pill">
+                        <span>Design</span>
+                        <span>Finance</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="hero-highlight">CA Aspirant &amp;</span>
+                        <span class="hero-creator">Creator.</span>
+                    </h1>
+                    <p class="hero-desc">
+                        Designing intelligent financial solutions and automated tax calculators that follow professional accounting standards.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap align-items-center">
+                        <a href="./about" class="btn-hero-primary">Resume</a>
+                        <a href="./tax" class="btn-hero-outline">Tax Tool</a>
+                    </div>
+                    <!-- Social Links -->
+                    <div class="d-flex gap-4 mt-4">
+                        <a href="https://linkedin.com/in/prajwalshresthaaa" target="_blank" class="social-link">
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                            LinkedIn
+                        </a>
+                        <a href="https://youtube.com/@Prajwalshresthaa" target="_blank" class="social-link yt">
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                            YouTube
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Photo -->
+                <div class="col-md-6 d-flex justify-content-center justify-content-md-end">
+                    <div class="hero-img-wrap">
+                        <img src="picture.jpg" alt="Prajwal Shrestha">
+                        <!-- Dot pattern decoration -->
+                        <div class="dots-decoration">
+                            <!-- 5 columns × 10 rows = 50 dots -->
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section">
+        <div class="container" style="max-width:1100px;">
+            <div class="section-label">Gallery</div>
+            <div class="row g-3">
+                <div class="col-6 col-md-3">
+                    <div class="gallery-item">
+                        <img src="pic1.jpg" alt="Gallery 1" class="gallery-img">
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="gallery-item">
+                        <img src="pic2.jpg" alt="Gallery 2" class="gallery-img">
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="gallery-item">
+                        <img src="pic3.jpg" alt="Gallery 3" class="gallery-img">
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="gallery-item">
+                        <img src="pic6.jpg" alt="Gallery 4" class="gallery-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center">
+        <p>@prajwal shrestha2026</p>
+    </footer>
+</body>
+</html>
